@@ -93,7 +93,7 @@ If we change this policy, we will update the date above and, for significant cha
 
 **Guest journals:** open your account in guest mode, then **Erase guest journal**.
 
-**Without the app:** email [manorajournal@gmail.com](mailto:manorajournal@gmail.com?subject=Account%20%26%20Data%20Deletion%20Request) with the subject "Account & Data Deletion Request", from the email address or with the phone number you signed in with. We will delete your Firebase sign-in record within 30 days, unless the law requires us to keep it. A journal is only on the phone where it was written, so we cannot reach it; uninstalling the app removes it from that phone.
+> **Without the app:** use [Delete your Manora account](delete/) to email a request from the address or with the phone number you signed in with. We will delete your Firebase sign-in record within 30 days, unless the law requires us to keep it. A journal is only on the phone where it was written, so we cannot reach it; uninstalling the app removes it from that phone.
 
 You can also remove Manora's access to your Google account at any time in your [Google Account settings](https://myaccount.google.com/connections).
 
