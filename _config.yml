@@ -1,0 +1,7 @@
+title: Manora policies
+description: Privacy Policy and Terms of Service for the Manora journaling app.
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+exclude: [README.md]

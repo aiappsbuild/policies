@@ -1,157 +1,151 @@
-Legal Policies for Manora
+---
+layout: default
+title: Manora · Privacy Policy and Terms of Service
+---
 
-1. Privacy Policy
+## At a glance {#at-a-glance}
 
-Last Updated: November 5, 2026
+> **Your journal stays on your phone.** Entries, photos and moods are encrypted on your device and are never uploaded to us.
+>
+> **We only hold what sign-in needs.** If you sign in, Google's Firebase service keeps your sign-in identity. Guest mode needs no account at all.
+>
+> **No ads, no analytics, no selling.** Manora has no advertising, tracking or crash-reporting tools, and we never sell your data.
+>
+> **You stay in control.** Export your journal, or delete your account and journal at any time from inside the app.
 
-1. Introduction & Statutory Authority
+<p class="meta">Last updated: 2 December 2026 · Manora is for adults (18 and over) in India.</p>
 
-Welcome to Manora ("we," "our," or "us"). We respect your privacy and are committed to protecting your personal data in accordance with the Digital Personal Data Protection Act, 2023 (DPDPA), the Information Technology Act, 2000, and the rules framed thereunder.
+## Privacy Policy {#privacy}
 
-This Privacy Policy explains how we collect, process, store, and safeguard your digital personal data when you use our Android mobile application (the "App"). Under the DPDPA, you are designated as the Data Principal, and we act as the Data Fiduciary.
+### 1. Who we are
 
-2. Information We Collect
+Manora is a personal journaling app for Android, operated by Debasis Pattnaik ("we", "us"). This policy explains what personal data the app handles, where it is kept and the choices you have. We process personal data in line with India's Digital Personal Data Protection Act, 2023 and the Information Technology Act, 2000. Under that Act you are the Data Principal and we are the Data Fiduciary.
 
-We collect personal data strictly necessary for providing our services:
+### 2. What stays on your phone {#on-device}
 
-A. Information Provided via Google Sign-In
+Everything you write in Manora is stored only on your phone, encrypted with a key held in Android's secure storage. We cannot see it, and it is not sent to us or to any cloud service. This includes:
 
-When you log in using your Google Account, we request your explicit consent to access basic profile details authorized via Google OAuth:
+- journal entries, drafts, titles, moods, tags and Quick Notes
+- photos you attach, and a profile photo if you add one
+- your profile details and app settings
+- reminders you set, which are scheduled by your phone (the lock screen shows only "Manora", not your note)
+- a place, only if you tap to add one: it is rounded to about 1 km and never collected in the background
 
-Primary email address
+Android cloud backup is switched off for Manora, so your journal is not copied to your Google Drive backup. This also means that if you lose your phone or uninstall the app, your journal cannot be recovered unless you exported it.
 
-Full name / display name
+App lock uses your phone's own fingerprint, face or screen lock. Manora never receives your biometric data.
 
-Profile picture URL
+### 3. What sign-in shares {#sign-in}
 
-Unique Google User ID
+You can use Manora as a guest, with no account. If you sign in, your sign-in is handled by Firebase Authentication, a service of Google:
 
-B. Automatically Collected Data
+| Sign-in method | Data held by Firebase |
+|---|---|
+| Google | Your email address, name, profile photo link and Google account ID |
+| Mobile number | Your phone number (a one-time code is sent by SMS) |
+| Both | A Firebase user ID, and sign-in times |
 
-When you access the App, our servers or service providers (such as Google Play Services or Firebase) may collect standard device metrics:
+Google may also process technical information, such as your IP address and device details, to keep sign-in secure. This is governed by [Google's Privacy Policy](https://policies.google.com/privacy). Firebase may store this data on servers outside India.
 
-Device hardware model, operating system version, and IP address
+### 4. Why we use it
 
-Unique device identifiers (e.g., Android ID, GAID)
+We use your sign-in data only to identify you, keep your account secure and let you delete it. We do not use it for advertising or profiling, and we do not sell, rent or trade personal data.
 
-App performance logs, crash reports, and system telemetry
+### 5. What Manora does not do
 
-C. User Provided Data
+- no analytics, advertising IDs or tracking
+- no crash-reporting or telemetry services
+- no AI processing of your journal
+- no syncing or uploading of your journal
 
-Any additional information, feedback, support messages, or content you voluntarily submit while using the App.
+### 6. When data leaves Manora
 
-3. Purpose of Data Processing & Legal Basis
+Only when you choose to send it:
 
-We process your personal data only for lawful purposes based on your explicit, informed consent:
+- **Share** sends the entry you pick to the app you pick. That app's own policy then applies.
+- **Export** saves an unencrypted copy of your journal to a folder you choose. You are responsible for that copy, and deleting your account does not remove it.
 
-Authentication: To identify you and maintain your account securely via Google Sign-In.
+We may disclose information if Indian law, a court order or a lawful authority requires it. Because your journal is only on your phone, we cannot disclose its contents.
 
-App Functionality: To deliver the features and services requested by you.
+### 7. Security
 
-Service Quality: To fix crashes, optimize network performance, and improve user experience.
+Your journal is encrypted on your device, Manora blocks screenshots and blanks itself in recent apps if you choose, and the app makes no connections except those needed for sign-in. No system is perfectly secure: please keep your phone protected with a screen lock.
 
-Communications: To send essential account notices, security alerts, and customer support responses.
+### 8. How long we keep data
 
-We do not sell, rent, or trade your personal data or Google user data to third parties.
+Data on your phone stays until you delete it, delete your account, or uninstall the app. Firebase keeps your sign-in record until your account is deleted.
 
-4. Data Sharing & Cross-Border Transfers
+### 9. Your rights
 
-Third-Party Service Providers: We may process your data using trusted service providers (e.g., Google Cloud, Firebase) solely to support App operations under strict data protection agreements.
+You can ask to access, correct or erase your personal data, withdraw your consent (this does not affect processing that happened before), nominate someone to act for you in case of death or incapacity, and raise a grievance. Most of this you can do directly in the app; for anything else, write to us at the address in [Contact](#grievance).
 
-Legal Obligations: We may disclose data if required by Indian law enforcement, court orders, or statutory mandates.
+### 10. Children
 
-Cross-Border Transfer: Your data may be stored or processed on servers outside India (e.g., Google Cloud infrastructure) in compliance with Section 16 of the DPDPA and central government notifications.
+Manora is for adults aged 18 and over. We do not knowingly process children's personal data. If you believe a child is using Manora, contact us and we will delete their account.
 
-5. Rights of the Data Principal (Your Rights in India)
+### 11. Changes to this policy
 
-Under the Digital Personal Data Protection Act, 2023, you have the following explicit rights:
+If we change this policy, we will update the date above and, for significant changes, give notice in the app or on this page before they take effect.
 
-Right to Access: Request a summary of your personal data being processed and the identities of third parties with whom it has been shared.
+## Delete your account and data {#deletion}
 
-Right to Correction & Erasure: Request the correction of inaccurate or incomplete data, or the complete erasure of your personal data when the processing purpose is fulfilled.
+**In the app (immediate):** open your account, then **Delete account**. You confirm it is you, and Manora removes your sign-in from Firebase and your journal, photos and encryption key from your phone. It cannot be undone, so export first if you want a copy.
 
-Right of Grievance Redressal: Access a readily available mechanism to resolve privacy-related complaints.
+**Guest journals:** open your account in guest mode, then **Erase guest journal**.
 
-Right to Nominate: Nominate another individual to exercise your rights under the DPDPA in the event of death or incapacity.
+**Without the app:** email [manorajournal@gmail.com](mailto:manorajournal@gmail.com?subject=Account%20%26%20Data%20Deletion%20Request) with the subject "Account & Data Deletion Request", from the email address or with the phone number you signed in with. We will delete your Firebase sign-in record within 30 days, unless the law requires us to keep it. A journal is only on the phone where it was written, so we cannot reach it; uninstalling the app removes it from that phone.
 
-Right to Withdraw Consent: Withdraw your consent at any time. Withdrawal does not affect the lawfulness of processing done prior to withdrawal.
+You can also remove Manora's access to your Google account at any time in your [Google Account settings](https://myaccount.google.com/connections).
 
-6. Account & Data Deletion
+## Terms of Service {#terms}
 
-You can exercise your right to erasure by requesting full deletion of your account and data:
+### 1. Agreement
 
-Deletion Email: Send an email to manorajournal@gmail.com with the subject line "Account & Data Deletion Request".
+By downloading or using Manora (the "App"), operated by Debasis Pattnaik, you agree to these Terms and to the [Privacy Policy](#privacy). If you do not agree, please do not use the App.
 
-Processing Time: We will permanently delete or anonymise your personal data within 30 days, unless retaining it is mandatory by law.
+### 2. Who can use Manora
 
-Google Access Revocation: You may also revoke our access to your Google Account at any time via Google Security Settings.
+You must be at least 18 years old. You are responsible for keeping your phone and sign-in secure, and for the accuracy of the details you give.
 
-7. Children's Data & Guardianship
+### 3. Your journal is yours
 
-Our App is not targeted toward individuals under 18 years of age. In accordance with the DPDPA, we do not knowingly process personal data of children or track/behaviourally monitor minors without verifiable parental or legal guardian consent.
+You own everything you write and add. We claim no rights over it, and because it stays on your phone, we never see it. Keep your own exports if your journal matters to you: we cannot restore a journal lost with a phone, an uninstall or an erased guest journal.
 
-8. Data Security & Storage Limitation
+### 4. Not medical or emergency help
 
-We implement reasonable technical, operational, and organisational safeguards (including encryption in transit and at rest) to prevent unauthorised access or data breaches. Personal data is retained only for as long as necessary to fulfill the specified processing purpose or to comply with statutory retention requirements under Indian law.
+Manora is a tool for personal reflection. It is not therapy, medical care, diagnosis or professional advice, and it is not monitored. If you are in crisis or in danger, call **112** (India's emergency number) or contact a qualified professional.
 
-9. Grievance Officer & Contact Information
+### 5. Acceptable use
 
-In accordance with the Information Technology Act, 2000, IT Rules, 2021, and the DPDPA 2023, the details of our Grievance Officer for privacy concerns are provided below:
+Do not use Manora to break the law, infringe others' rights, impersonate anyone, harm minors, or interfere with the App or its security. Do not post or transmit content that is defamatory, obscene or unlawful, or that threatens the unity, integrity, defence, security or sovereignty of India, or friendly relations with foreign states.
 
-Name of Grievance Officer: Manora Admin
+### 6. Ending your use
 
-Designation: Grievance Redressal Officer
+You can stop using Manora and delete your account at any time (see [Delete your account and data](#deletion)). We may suspend a sign-in that is used to break these Terms or the law.
 
-Email Address: manorajournal@gmail.com
+### 7. Intellectual property
 
-We will acknowledge your grievance within 24 hours and resolve it within 15 days of receipt.
+The App, including its code, design, graphics and name, belongs to Debasis Pattnaik. These Terms give you a personal, non-transferable right to use it.
 
-2. Terms of Service
+### 8. No warranties and limitation of liability
 
-Last Updated: November 5, 2026
+The App is provided "as is" and "as available". To the fullest extent allowed by Indian law, we are not liable for indirect, incidental or consequential loss, including loss of journal data, arising from your use of, or inability to use, the App. Nothing in these Terms limits rights you have under Indian consumer law.
 
-1. Acceptance of Terms
+### 9. Changes
 
-By downloading, registering for, or using Manora ("App"), operated by Debasis Pattnaik ("we," "us," or "our"), you agree to be bound by these Terms of Service. If you do not agree, do not use the App.
+We may update these Terms. We will change the date above and, for significant changes, give notice in the app or on this page first. Continuing to use Manora after that means you accept the update.
 
-2. User Accounts & Registration
+### 10. Governing law
 
-You must be at least 18 years of age (or possess valid parental/guardian consent if between 13 and 18) to use this App in India.
+These Terms are governed by the laws of India. Disputes are subject to the exclusive jurisdiction of the courts in Bhubaneswar, Odisha, India.
 
-Authentication via Google Sign-In requires maintaining the confidentiality of your credentials.
+## Contact and grievances {#grievance}
 
-You agree that all information provided during registration is accurate and truthful.
+For privacy questions, deletion requests and complaints, our Grievance Officer is:
 
-3. Prohibited & Unlawful Activities
+- **Name:** Manora Admin
+- **Designation:** Grievance Redressal Officer
+- **Email:** [manorajournal@gmail.com](mailto:manorajournal@gmail.com)
+- **Location:** Bhubaneswar, Odisha, India
 
-You agree not to use the App to post, upload, or transmit any content or engage in activity that:
-
-Belongs to another person and to which you have no right.
-
-Is defamatory, obscene, harmful to minors, invasive of another's privacy, or violates any law in force in India.
-
-Impersonates another person or entity.
-
-Introduces viruses, trojans, or computer code designed to disrupt, limit, or destroy computer hardware or software.
-
-Threatens the unity, integrity, defense, security, or sovereignty of India, or friendly relations with foreign states.
-
-4. Intellectual Property
-
-All rights, titles, and interests in the App, including software code, UI designs, graphics, and trademarks, remain the exclusive property of Debasis Pattnaik.
-
-5. Limitation of Liability & Warranties
-
-The App is provided on an "AS IS" and "AS AVAILABLE" basis without warranties of any kind. To the maximum extent permitted under Indian law, we shall not be liable for any indirect, incidental, or consequential damages resulting from your access to or inability to access the App.
-
-6. Governing Law & Dispute Resolution
-
-These Terms shall be governed by and construed in accordance with the laws of the Republic of India. Any dispute, controversy, or claim arising out of or relating to these Terms shall be subject to the exclusive jurisdiction of the courts located in Bhubaneswar, Odisha, India.
-
-7. Contact Details
-
-For any questions regarding these Terms, please reach out to:
-
-Email: manorajournal@gmail.com
-
-Location: Bhubaneswar, Odisha, India
+We will acknowledge your grievance within 24 hours and resolve it within 15 days of receipt. If you are not satisfied, you may complain to the Data Protection Board of India.
