@@ -5,7 +5,7 @@ title: Manora · Privacy Policy and Terms of Service
 
 ## At a glance {#at-a-glance}
 
-> **Your journal stays on your phone.** Entries, photos and moods are encrypted on your device and are never uploaded to us.
+> **Your journal stays on your phone.** Entries, photos, drawings and moods are encrypted on your device and are never uploaded to us.
 >
 > **We only hold what sign-in needs.** If you sign in, Google's Firebase service keeps your sign-in identity. Guest mode needs no account at all.
 >
@@ -28,7 +28,7 @@ Manora is a personal journaling app for Android, operated by Debasis Pattnaik ("
 Everything you write in Manora is stored only on your phone, encrypted with a key held in Android's secure storage. We cannot see it, and it is not sent to us or to any cloud service. This includes:
 
 - journal entries, drafts, titles, moods, tags and Quick Notes
-- photos you attach, and a profile photo if you add one
+- photos and drawings you add (doodles are kept as compact drawings, never sent anywhere), and a profile photo if you add one
 - your profile details and app settings
 - reminders you set, which are scheduled by your phone (the lock screen shows only "Manora", not your note)
 - a place, only if you tap to add one: it is rounded to about 1 km and never collected in the background
