@@ -9,11 +9,13 @@ title: Manora · Privacy Policy and Terms of Service
 >
 > **We only hold what sign-in needs.** If you sign in, Google's Firebase service keeps your sign-in identity. Guest mode needs no account at all.
 >
+> **Speak stays private too.** Voice entries are transcribed on your phone, and no audio is ever kept.
+>
 > **No ads, no analytics, no selling.** Manora has no advertising, tracking or crash-reporting tools, and we never sell your data.
 >
 > **You stay in control.** Export your journal, or delete your account and journal at any time from inside the app.
 
-<p class="meta">Last updated: 2 December 2026 · Manora is for adults (18 and over) in India.</p>
+<p class="meta">Last updated: 4 December 2026 · Manora is for adults (18 and over) in India.</p>
 
 ## Privacy Policy {#privacy}
 
@@ -30,6 +32,7 @@ Everything you write in Manora is stored only on your phone, encrypted with a ke
 - your profile details and app settings
 - reminders you set, which are scheduled by your phone (the lock screen shows only "Manora", not your note)
 - a place, only if you tap to add one: it is rounded to about 1 km and never collected in the background
+- words you speak with **Speak**: your phone turns your voice into text on the device itself. Manora never sends your voice anywhere and never records or keeps audio; only the words you choose to save become an entry
 
 Android cloud backup is switched off for Manora, so your journal is not copied to your Google Drive backup. This also means that if you lose your phone or uninstall the app, your journal cannot be recovered unless you exported it.
 
